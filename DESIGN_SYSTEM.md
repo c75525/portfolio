@@ -16,6 +16,7 @@ The site is intentionally understated and derived from Samuel Platten's original
 
 - Background: `#fffbcf`
 - Text and links: `#aeab8b`
+- CV entry titles: `#282422`
 
 ## Layout and spacing
 
