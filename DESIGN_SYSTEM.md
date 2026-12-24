@@ -8,7 +8,7 @@ The site is intentionally understated and derived from Samuel Platten's original
 
 - Primary typeface: local `ABCArealSuperfamilyVariable.ttf`, exposed as `ABCArealHub`
 - Fallbacks: Arial, sans-serif
-- Base size: 12px
+- Base size: 16px minimum
 - Body leading: 1.45
 - Titles, section names, years, and entries retain the base font rather than introducing a display hierarchy.
 
@@ -19,7 +19,9 @@ The site is intentionally understated and derived from Samuel Platten's original
 
 ## Layout and spacing
 
-- Interior-page content measure: up to 38rem
+- CV page uses a 16-column CSS grid with a maximum content width of 76rem.
+- On wide screens, `Visual & Writing` and `Music` each occupy eight columns.
+- Below 40rem, sections stack and span all 16 columns.
 - Horizontal margin: 1.5rem minimum
 - Desktop vertical page padding: 4rem
 - Mobile vertical page padding: 2rem
@@ -27,7 +29,7 @@ The site is intentionally understated and derived from Samuel Platten's original
 
 ## Responsive behavior
 
-- Content remains a single text column.
+- CV sections sit side-by-side on wide screens and stack below 40rem.
 - The homepage artboard has separate desktop and mobile text positions.
 - Interior pages reduce vertical padding below 40rem.
 
